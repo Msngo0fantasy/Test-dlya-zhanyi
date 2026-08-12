@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сақ Алтыны — Тест по истории и географии Казахстана</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ornament-row"></div>
+
+<header>
+  <div class="eyebrow">Тарих және География • Казахстан</div>
+  <h1>Сақ Алтыны</h1>
+  <p class="subtitle">Тест по истории и географии Казахстана для 6–12 классов. Каждый запуск собирает 50 случайных вопросов из банка на 200 вопросов и перемешивает варианты ответов — тест никогда не выглядит одинаково дважды.</p>
+</header>
+
+<main>
+
+  <section id="screen-start" class="panel">
+    <div class="start-grid">
+      <div class="stat"><b id="bank-size">—</b><span>вопросов в банке</span></div>
+      <div class="stat"><b>50</b><span>в тесте</span></div>
+      <div class="stat"><b>5</b><span>вариантов</span></div>
+    </div>
+
+    <div class="category-label">Выберите раздел теста</div>
+    <div class="category-grid">
+      <button class="category-card" data-cat="history">
+        <div>
+          <div class="cc-title">История Казахстана</div>
+          <div class="cc-sub">От саков и усуней до независимости</div>
+        </div>
+        <div class="cc-count" id="count-history">—</div>
+      </button>
+      <button class="category-card" data-cat="geo">
+        <div>
+          <div class="cc-title">География Казахстана</div>
+          <div class="cc-sub">Рельеф, реки, озёра, города, ресурсы</div>
+        </div>
+        <div class="cc-count" id="count-geo">—</div>
+      </button>
+      <button class="category-card" data-cat="mixed">
+        <div>
+          <div class="cc-title">Смешанный тест</div>
+          <div class="cc-sub">История и география вместе</div>
+        </div>
+        <div class="cc-count" id="count-mixed">—</div>
+      </button>
+    </div>
+  </section>
+
+  <section id="screen-quiz" class="panel hidden">
+    <div class="quiz-head">
+      <div class="medallion">
+        <svg width="64" height="64" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="27" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="6"/>
+          <circle id="medallion-ring" cx="32" cy="32" r="27" fill="none" stroke="url(#grad)" stroke-width="6" stroke-linecap="round" stroke-dasharray="169.6" stroke-dashoffset="169.6"/>
+          <defs>
+            <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#3f8c86"/>
+              <stop offset="100%" stop-color="#e8c877"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="num" id="medallion-num">1</div>
+      </div>
+      <div class="progress-info">
+        <div class="label">Вопрос <span id="q-current">1</span> из <span id="q-total">50</span></div>
+        <div class="track"><div class="track-fill" id="track-fill" style="width:2%"></div></div>
+      </div>
+      <div class="score-pill">✓ <span id="score-current">0</span></div>
+    </div>
+
+    <div id="cat-tag" class="cat-tag">История</div>
+    <div class="question" id="question-text">—</div>
+    <div class="options" id="options-container"></div>
+
+    <div class="quiz-nav">
+      <button id="btn-next">Далее →</button>
+    </div>
+  </section>
+
+  <section id="screen-results" class="panel hidden">
+    <div class="result-medallion">
+      <svg width="150" height="150" viewBox="0 0 150 150">
+        <circle cx="75" cy="75" r="64" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="10"/>
+        <circle id="result-ring" cx="75" cy="75" r="64" fill="none" stroke="url(#grad2)" stroke-width="10" stroke-linecap="round" stroke-dasharray="402" stroke-dashoffset="402"/>
+        <defs>
+          <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3f8c86"/>
+            <stop offset="100%" stop-color="#e8c877"/>
+          </linearGradient>
+        </defs>
+      </svg>
+      <div class="num"><b id="result-score">0/50</b><span>правильных</span></div>
+    </div>
+    <div class="result-title" id="result-title">—</div>
+    <div class="result-sub" id="result-sub">—</div>
+    <button class="primary" id="btn-retry">Пройти новый тест</button>
+    <button class="secondary" id="btn-review">Показать разбор ошибок</button>
+    <div id="review-list" style="margin-top:20px;display:flex;flex-direction:column;gap:10px;"></div>
+  </section>
+
+</main>
+
+<footer>Раздел истории охватывает программу 6–12 классов от эпохи саков и усуней до современной независимости. Раздел географии охватывает рельеф, гидрографию, климат, города и природные ресурсы Казахстана.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
